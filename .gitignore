@@ -3,3 +3,14 @@ node_modules/
 database.sqlite
 temp_tickets/
 .DS_Store
+
+# Backend
+backend/target/
+backend/.mvn/
+*.class
+*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
